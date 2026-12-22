@@ -1,0 +1,442 @@
+[
+    {
+        "channel": "status",
+        "type": "update",
+        "data": [
+            {
+                "version": "2.0.10",
+                "system": "online",
+                "api_version": "v2",
+                "connection_id": 17614819211907197118,
+                "upcoming_maintenance": [],
+                "emergency": []
+            }
+        ]
+    },
+    {
+        "method": "subscribe",
+        "result": {
+            "channel": "book",
+            "depth": 10,
+            "snapshot": true,
+            "symbol": "BTC/USD"
+        },
+        "success": true,
+        "time_in": "2026-12-22T16:01:53.896390Z",
+        "time_out": "2026-12-22T16:01:53.896439Z"
+    },
+    {
+        "channel": "book",
+        "type": "snapshot",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45493.1,
+                        "qty": 0.000625
+                    },
+                    {
+                        "price": 45493.0,
+                        "qty": 0.0001
+                    },
+                    {
+                        "price": 45492.7,
+                        "qty": 0.31550608
+                    },
+                    {
+                        "price": 45492.6,
+                        "qty": 6e-05
+                    },
+                    {
+                        "price": 45492.4,
+                        "qty": 0.4914178
+                    },
+                    {
+                        "price": 45491.1,
+                        "qty": 0.60823394
+                    },
+                    {
+                        "price": 45491.0,
+                        "qty": 1.97501617
+                    },
+                    {
+                        "price": 45490.6,
+                        "qty": 0.49143705
+                    },
+                    {
+                        "price": 45490.3,
+                        "qty": 6e-05
+                    },
+                    {
+                        "price": 45488.0,
+                        "qty": 6e-05
+                    }
+                ],
+                "asks": [
+                    {
+                        "price": 45493.2,
+                        "qty": 0.52347496
+                    },
+                    {
+                        "price": 45494.2,
+                        "qty": 0.26490194
+                    },
+                    {
+                        "price": 45494.3,
+                        "qty": 0.52945682
+                    },
+                    {
+                        "price": 45494.7,
+                        "qty": 6e-05
+                    },
+                    {
+                        "price": 45494.8,
+                        "qty": 0.5917887
+                    },
+                    {
+                        "price": 45496.2,
+                        "qty": 0.032
+                    },
+                    {
+                        "price": 45496.3,
+                        "qty": 0.02125091
+                    },
+                    {
+                        "price": 45496.7,
+                        "qty": 0.16608977
+                    },
+                    {
+                        "price": 45496.8,
+                        "qty": 0.55615465
+                    },
+                    {
+                        "price": 45497.0,
+                        "qty": 6e-05
+                    }
+                ],
+                "checksum": 934566812,
+                "timestamp": "2026-12-22T16:01:54.042847Z"
+            }
+        ]
+    },
+    {
+        "channel": "heartbeat"
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45492.4,
+                        "qty": 0.0
+                    },
+                    {
+                        "price": 45487.8,
+                        "qty": 0.0002
+                    }
+                ],
+                "asks": [],
+                "checksum": 3716039324,
+                "timestamp": "2026-12-22T16:01:54.343913Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45489.8,
+                        "qty": 0.51225228
+                    }
+                ],
+                "asks": [],
+                "checksum": 2752457459,
+                "timestamp": "2026-12-22T16:01:54.344603Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [],
+                "asks": [
+                    {
+                        "price": 45493.2,
+                        "qty": 0.53040577
+                    }
+                ],
+                "checksum": 331807402,
+                "timestamp": "2026-12-22T16:01:54.347144Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [],
+                "asks": [
+                    {
+                        "price": 45493.2,
+                        "qty": 0.52347496
+                    }
+                ],
+                "checksum": 2752457459,
+                "timestamp": "2026-12-22T16:01:54.350221Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45490.6,
+                        "qty": 0.0
+                    },
+                    {
+                        "price": 45487.8,
+                        "qty": 0.0002
+                    }
+                ],
+                "asks": [],
+                "checksum": 341784893,
+                "timestamp": "2026-12-22T16:01:54.352811Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45491.7,
+                        "qty": 0.54471098
+                    }
+                ],
+                "asks": [],
+                "checksum": 2300650482,
+                "timestamp": "2026-12-22T16:01:54.355232Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [],
+                "asks": [
+                    {
+                        "price": 45493.2,
+                        "qty": 0.53040577
+                    }
+                ],
+                "checksum": 1055454123,
+                "timestamp": "2026-12-22T16:01:54.355439Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [],
+                "asks": [
+                    {
+                        "price": 45493.2,
+                        "qty": 0.52347496
+                    }
+                ],
+                "checksum": 2300650482,
+                "timestamp": "2026-12-22T16:01:54.358226Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45491.7,
+                        "qty": 0.0
+                    },
+                    {
+                        "price": 45487.8,
+                        "qty": 0.0002
+                    }
+                ],
+                "asks": [],
+                "checksum": 341784893,
+                "timestamp": "2026-12-22T16:01:54.392944Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45492.7,
+                        "qty": 0.0
+                    },
+                    {
+                        "price": 45487.3,
+                        "qty": 0.00015
+                    }
+                ],
+                "asks": [],
+                "checksum": 1710441650,
+                "timestamp": "2026-12-22T16:01:54.393027Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45489.8,
+                        "qty": 0.0
+                    },
+                    {
+                        "price": 45487.1,
+                        "qty": 0.02143587
+                    }
+                ],
+                "asks": [],
+                "checksum": 3088610455,
+                "timestamp": "2026-12-22T16:01:54.393382Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45489.6,
+                        "qty": 0.36458863
+                    }
+                ],
+                "asks": [],
+                "checksum": 1800358984,
+                "timestamp": "2026-12-22T16:01:54.394528Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [],
+                "asks": [
+                    {
+                        "price": 45493.2,
+                        "qty": 0.53040577
+                    }
+                ],
+                "checksum": 3514006263,
+                "timestamp": "2026-12-22T16:01:54.395956Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45489.6,
+                        "qty": 0.0
+                    },
+                    {
+                        "price": 45487.1,
+                        "qty": 0.02143587
+                    }
+                ],
+                "asks": [],
+                "checksum": 1410911843,
+                "timestamp": "2026-12-22T16:01:54.401984Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [
+                    {
+                        "price": 45490.7,
+                        "qty": 0.54472231
+                    }
+                ],
+                "asks": [],
+                "checksum": 3617223378,
+                "timestamp": "2026-12-22T16:01:54.475107Z"
+            }
+        ]
+    },
+    {
+        "channel": "book",
+        "type": "update",
+        "data": [
+            {
+                "symbol": "BTC/USD",
+                "bids": [],
+                "asks": [
+                    {
+                        "price": 45496.3,
+                        "qty": 0.0
+                    },
+                    {
+                        "price": 45497.1,
+                        "qty": 0.0002
+                    }
+                ],
+                "checksum": 3879110707,
+                "timestamp": "2026-12-22T16:01:54.579636Z"
+            }
+        ]
+    }
+]
