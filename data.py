@@ -66,15 +66,41 @@ def main():
 
             if element not in bids and element["qty"]:
                 bids.insert(left, element)
-                
-         # print("this is an update in asks: ", update["data"][0]["asks"])
-          #print("\n")
-    
-    bids = bids[:10]
 
+        for element in update["data"][0]["asks"]:
+            updateAsk = element["price"]
+            if updateAsk > asks[-1]["price"] and element["qty"] > 0:
+                asks.append(element)
+            else:
+                left, right = 0, len(asks) - 1
+                while left <= right:
+                    mid = (left + right) // 2
+                    if updateAsk == asks[mid]["price"] and element["qty"]:
+                        asks[mid]["qty"] = element["qty"]
+                        break
+                    elif updateAsk == asks[mid]["price"] and element["qty"] == 0:
+                        asks.remove(asks[mid])
+                        break
+                    elif updateAsk > asks[mid]["price"]:
+                        left = mid + 1
+                    else:
+                            right = mid - 1
+
+            if element not in asks and element["qty"]:
+                asks.insert(left, element)
+
+    bids = bids[:10]
+    asks = asks[:10]
+    
     for bid in bids:
-          print("This is a bid: ", bid)
+         print("This is a bid: ", bid)
     print("Length of new bids list: ", len(bids))
+    
+    for ask in asks:
+        print("This is a ask: ", ask)
+    
+    print("Length of new asks list: ", len(asks))
+    
     print("All Done")
 
 #run code
