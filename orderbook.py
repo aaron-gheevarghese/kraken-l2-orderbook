@@ -5,9 +5,9 @@ class OrderBook:
         self.asks = sorted(asks, key=lambda x: x["price"])
         self.bids = self.bids[:10]
         self.asks = self.asks[:10]
-        self.best_bid = self.bids[0]
-        self.best_ask = self.asks[0]
-        self.spread = self.best_bid - self._best_ask
+        self.best_bid = self.bids[0]["price"]
+        self.best_ask = self.asks[0]["price"]
+        self.spread = self.best_ask - self.best_bid
 
     def update(self, updates):
         for update in updates:
@@ -54,10 +54,11 @@ class OrderBook:
         
                     if element not in self.asks and element["qty"]:
                         self.asks.insert(left, element)
+
         self.bids = self.bids[:10]
         self.asks = self.asks[:10]
-        self.best_bid = self.bids[0]
-        self.best_ask = self.asks[0]
-        self.spread = self.best_bid - self._best_ask
+        self.best_bid = self.bids[0]["price"]
+        self.best_ask = self.asks[0]["price"]
+        self.spread = self.best_ask - self.best_bid
 
 
