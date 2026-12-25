@@ -1,9 +1,8 @@
 from decimal import Decimal
 import json
+from orderbook import OrderBook
 
 def main():
-    BIDS, ASKS = [], []
-
     #Read from data.json
     with open("data.json", "r", encoding="utf-8") as file:
             content = file.read()
@@ -40,66 +39,16 @@ def main():
                       asks = data[row]
                       break
 
-    #bids gotta be sorted highest to lowest, asks gotta be sorted lowest to highest which is done by default. now i use that lambda to make sure everything is sorted by price.
-    bids = sorted(bids, key=lambda x: x["price"], reverse=True)
-    asks = sorted(asks, key=lambda x: x["price"])
+    orderBook = OrderBook(bids, asks)
+    orderBook.update(updates)
 
-    for update in updates:
-        for element in update["data"][0]["bids"]:
-            updateBid = element["price"]
-            if updateBid < bids[-1]["price"] and element["qty"] > 0:
-                bids.append(element)
-            else:
-                left, right = 0, len(bids) - 1
-                while left <= right:
-                    mid = (left + right) // 2
-                    if updateBid == bids[mid]["price"] and element["qty"]:
-                        bids[mid]["qty"] = element["qty"]
-                        break
-                    elif updateBid == bids[mid]["price"] and element["qty"] == 0:
-                        bids.remove(bids[mid])
-                        break
-                    elif updateBid < bids[mid]["price"]:
-                        left = mid + 1
-                    else:
-                            right = mid - 1
-
-            if element not in bids and element["qty"]:
-                bids.insert(left, element)
-
-        for element in update["data"][0]["asks"]:
-            updateAsk = element["price"]
-            if updateAsk > asks[-1]["price"] and element["qty"] > 0:
-                asks.append(element)
-            else:
-                left, right = 0, len(asks) - 1
-                while left <= right:
-                    mid = (left + right) // 2
-                    if updateAsk == asks[mid]["price"] and element["qty"]:
-                        asks[mid]["qty"] = element["qty"]
-                        break
-                    elif updateAsk == asks[mid]["price"] and element["qty"] == 0:
-                        asks.remove(asks[mid])
-                        break
-                    elif updateAsk > asks[mid]["price"]:
-                        left = mid + 1
-                    else:
-                            right = mid - 1
-
-            if element not in asks and element["qty"]:
-                asks.insert(left, element)
-
-    bids = bids[:10]
-    asks = asks[:10]
-    
-    for bid in bids:
+    for bid in orderBook.bids:
          print("This is a bid: ", bid)
-    print("Length of new bids list: ", len(bids))
+    print("Length of new bids list: ", len(orderBook.bids))
     
-    for ask in asks:
+    for ask in orderBook.asks:
         print("This is a ask: ", ask)
-    
-    print("Length of new asks list: ", len(asks))
+    print("Length of new asks list: ", len(orderBook.asks))
     
     print("All Done")
 
